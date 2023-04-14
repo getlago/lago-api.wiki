@@ -17,8 +17,8 @@ brew install libpq
 rbenv init
 # close and re-open your terminal
 curl -fsSL https://github.com/rbenv/rbenv-installer/raw/main/bin/rbenv-doctor | bash
-rbenv install 3.0.1
-rbenv global 3.0.1
+rbenv install 3.2.2
+rbenv global 3.2.2
 ```
 
 - Install project dependencies
@@ -37,7 +37,7 @@ cp .env.dist .env
 
 - Install Rubocop locally (required for all developers)
 ```shell
-gem install rubocop rubocop-rspec rubocop-performance rubocop-rails rubocop-thread_safety
+gem install rubocop rubocop-rspec rubocop-performance rubocop-rails rubocop-thread_safety rubocop-graphql
 ```
 
 - Start the database by running `docker-compose up db`
